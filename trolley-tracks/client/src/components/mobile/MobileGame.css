@@ -1,0 +1,124 @@
+.mobile-game {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  padding: 20px;
+  color: white;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+}
+
+.round-info {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.step-indicator {
+  font-size: 16px;
+  color: #FFD700;
+}
+
+.selection-prompt {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+}
+
+.selection-prompt h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.station-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+  flex: 1;
+}
+
+.station-btn {
+  background: white;
+  color: #333;
+  border: 3px solid #2c3e50;
+  padding: 30px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+  min-height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.station-btn:hover {
+  background: #f0f0f0;
+  transform: scale(1.05);
+}
+
+.station-btn:active {
+  transform: scale(0.95);
+  background: #e0e0e0;
+}
+
+.progress-indicator {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: auto;
+  padding: 20px;
+}
+
+.progress-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  border: 2px solid white;
+}
+
+.progress-dot.active {
+  background: #FFD700;
+  border-color: #FFD700;
+}
+
+.progress-dot.completed {
+  background: #2ECC71;
+  border-color: #2ECC71;
+}
+
+.locked-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.locked-screen h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #2ECC71;
+}
+
+.locked-screen p {
+  font-size: 20px;
+  color: #ecf0f1;
+}

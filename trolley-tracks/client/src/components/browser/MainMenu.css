@@ -1,0 +1,111 @@
+.main-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+}
+
+.conductor-office {
+  background: rgba(139, 69, 19, 0.8);
+  border: 4px solid #654321;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 800px;
+  width: 90%;
+  color: white;
+}
+
+.conductor-office h1 {
+  font-size: 48px;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.chalkboard {
+  background: #2F4F2F;
+  border: 6px solid #654321;
+  border-radius: 8px;
+  padding: 30px;
+  margin: 30px 0;
+  text-align: center;
+}
+
+.chalkboard h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #F5DEB3;
+}
+
+.chalkboard .url {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 20px;
+  word-break: break-all;
+}
+
+.chalkboard .session-id {
+  font-size: 64px;
+  font-weight: bold;
+  color: #FFD700;
+  letter-spacing: 8px;
+  margin-top: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.departure-board {
+  background: #1a1a1a;
+  border: 3px solid #FFD700;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  min-height: 150px;
+}
+
+.departure-board h3 {
+  color: #FFD700;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.departure-board .waiting {
+  color: #888;
+  font-style: italic;
+}
+
+.player-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.player-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 20px;
+}
+
+.player-icon {
+  font-size: 28px;
+}
+
+.player-name {
+  font-weight: bold;
+}
+
+.instructions {
+  margin-top: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.instructions .note {
+  color: #FFD700;
+  font-style: italic;
+  margin-top: 5px;
+}

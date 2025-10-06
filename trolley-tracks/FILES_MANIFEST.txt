@@ -1,0 +1,63 @@
+TROLLEY TRACKS - File Manifest
+Generated: 2025-10-06
+
+=== ROOT LEVEL ===
+✓ README.md - Quick start guide
+✓ CLAUDE.md - Developer documentation  
+✓ START_HERE.md - Navigation guide
+✓ BUILD_SUMMARY.md - Build details
+✓ PROJECT_STRUCTURE.md - File organization
+✓ TESTING_CHECKLIST.md - QA checklist
+✓ MVP_STATUS.md - Implementation status
+✓ GAME_FLOW.md - Game flow diagrams
+✓ .gitignore - Git ignore rules
+✓ start-server.sh - Server launcher
+✓ start-client.sh - Client launcher
+
+=== SERVER (Backend) ===
+✓ server/package.json - Dependencies
+✓ server/index.js - Express + Socket.IO server
+✓ server/gameState.js - Game state manager
+✓ server/decisions.js - 18 decision questions
+
+=== CLIENT (Frontend) ===
+✓ client/package.json - Dependencies
+✓ client/vite.config.js - Vite configuration
+✓ client/.env - Environment variables
+✓ client/index.html - HTML template
+
+=== CLIENT SOURCE ===
+✓ client/src/main.jsx - React entry point
+✓ client/src/App.jsx - Root component
+✓ client/src/App.css - Global styles
+✓ client/src/constants.js - Colors, icons, config
+
+=== BROWSER COMPONENTS ===
+✓ client/src/components/BrowserView.jsx
+✓ client/src/components/browser/MainMenu.jsx
+✓ client/src/components/browser/MainMenu.css
+✓ client/src/components/browser/GameRound.jsx
+✓ client/src/components/browser/GameRound.css
+✓ client/src/components/browser/Leaderboard.jsx
+✓ client/src/components/browser/Leaderboard.css
+
+=== MOBILE COMPONENTS ===
+✓ client/src/components/MobileView.jsx
+✓ client/src/components/mobile/MobileLogin.jsx
+✓ client/src/components/mobile/MobileLogin.css
+✓ client/src/components/mobile/MobileLobby.jsx
+✓ client/src/components/mobile/MobileLobby.css
+✓ client/src/components/mobile/MobileGame.jsx
+✓ client/src/components/mobile/MobileGame.css
+✓ client/src/components/mobile/MobileLeaderboard.jsx
+✓ client/src/components/mobile/MobileLeaderboard.css
+
+=== DOCUMENTATION COUNT ===
+Root Documentation: 9 files
+Source Code Files: 30+ files
+Total Project Files: 40+ files
+
+=== EXTERNAL REFERENCE ===
+../prd.md - Product Requirements Document (parent directory)
+
+STATUS: ✅ All files created successfully

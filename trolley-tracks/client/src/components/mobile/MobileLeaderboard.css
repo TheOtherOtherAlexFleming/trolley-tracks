@@ -1,0 +1,89 @@
+.mobile-leaderboard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);
+  padding: 20px;
+  color: white;
+}
+
+.mobile-leaderboard h1 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #FFD700;
+  text-align: center;
+}
+
+.final-standings {
+  width: 100%;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.standing-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.standing-row:last-child {
+  margin-bottom: 0;
+}
+
+.medal {
+  font-size: 28px;
+  min-width: 30px;
+}
+
+.rank {
+  font-weight: bold;
+  color: #FFD700;
+  min-width: 30px;
+}
+
+.player-icon {
+  font-size: 24px;
+}
+
+.player-name {
+  flex: 1;
+  font-weight: bold;
+}
+
+.score {
+  background: #FFD700;
+  color: black;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.continue-btn {
+  background: #3498DB;
+  color: white;
+  border: none;
+  padding: 20px 60px;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.continue-btn:hover {
+  background: #2980B9;
+}
+
+.continue-btn:active {
+  transform: scale(0.98);
+}
